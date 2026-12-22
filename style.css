@@ -1,0 +1,329 @@
+
+
+   /* GLOBAL STYLES */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+
+
+   /* NAVBAR */
+
+
+.navbar {
+    background: linear-gradient(135deg, #101c3d, #1e40af);
+    padding: 18px 0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.15);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 0.3px;
+}
+
+.brand-icon {
+    background: #ffffff;
+    color: #1e40af;
+    padding: 6px 12px;
+    border-radius: 10px;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+
+
+   /* PAGE HEADING */
+
+
+.container > .text-center h1 {
+    color: #172554;
+    font-size: 36px;
+    letter-spacing: -1px;
+}
+
+.container > .text-center p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+
+
+   /* CALCULATOR CARDS */
+
+
+.calculator-card,
+.result-card {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.calculator-card:hover,
+.result-card:hover {
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.10);
+}
+
+.calculator-card h4,
+.result-card h4 {
+    color: #172554;
+    font-size: 21px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+
+   /* FORM INPUTS */
+
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #1e293b;
+    transition: 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.10);
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+
+
+   /* BUTTONS */
+
+
+.btn {
+    padding: 13px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e3a8a);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+.btn-outline-secondary:hover {
+    transform: translateY(-2px);
+}
+
+
+
+   /* EMPTY RESULT */
+
+
+.empty-icon {
+    width: 85px;
+    height: 85px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#emptyMessage h5 {
+    color: #334155;
+    font-weight: 700;
+}
+
+#emptyMessage p {
+    font-size: 14px;
+}
+
+
+
+   /* MONTHLY EMI DISPLAY */
+
+
+.emi-amount {
+    color: #2563eb;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 8px 0 20px;
+    overflow-wrap: anywhere;
+}
+
+
+
+   /* RESULT DETAILS */
+
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.result-item span {
+    color: #64748b;
+}
+
+.result-item strong {
+    color: #1e293b;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+
+
+   /* PAYMENT BREAKDOWN */
+
+
+.progress {
+    border-radius: 20px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    transition: width 0.5s ease;
+}
+
+.result-card hr {
+    border-color: #e2e8f0;
+    opacity: 1;
+}
+
+
+
+   /* TOTAL AMOUNT PAID */
+
+
+#totalCarCost {
+    color: #15803d !important;
+    font-weight: 800;
+    font-size: 21px !important;
+}
+
+.result-item.border-top {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0 !important;
+    padding: 17px;
+    border-radius: 12px;
+    margin-top: 25px !important;
+}
+
+.result-item.border-top span {
+    color: #166534;
+}
+
+
+
+   /* ERROR MESSAGE */
+
+
+#errorMessage {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+
+   /* FOOTER */
+
+
+footer {
+    background: #101c3d;
+    color: #cbd5e1;
+    font-size: 13px;
+    padding: 18px 0 !important;
+}
+
+
+
+   /* RESPONSIVE DESIGN */
+
+
+@media (max-width: 768px) {
+
+    .container.py-5 {
+        padding-top: 35px !important;
+        padding-bottom: 35px !important;
+    }
+
+    .container > .text-center h1 {
+        font-size: 28px;
+    }
+
+    .calculator-card,
+    .result-card {
+        padding: 23px;
+        border-radius: 14px;
+    }
+
+    .emi-amount {
+        font-size: 32px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .calculator-card,
+    .result-card {
+        padding: 17px;
+    }
+
+    .result-item {
+        font-size: 12px;
+    }
+
+    .emi-amount {
+        font-size: 28px;
+    }
+
+    .brand-icon {
+        padding: 5px 9px;
+    }
+}
